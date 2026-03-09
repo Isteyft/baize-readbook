@@ -54,6 +54,7 @@
     "rimraf": "6.0.1",
     "npm-run-all2": "7.0.1",
     "postcss": "8.4.27",
+    "@tailwindcss/postcss": "^4.1.18",
     "tailwindcss": "^4.0.0",
     "autoprefixer": "^10.4.0"
   }

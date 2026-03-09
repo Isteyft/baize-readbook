@@ -1,0 +1,5 @@
+export * from './parsers/doc'
+export * from './parsers/docx'
+export * from './parser-registry'
+export * from './parsers/epub'
+export * from './parsers/txt'

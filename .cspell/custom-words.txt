@@ -4,3 +4,12 @@ commitlint
 isteyft
 ming
 Prefixs
+topbar
+EOCD
+ecod
+idref
+ivxlcdm
+dtbncx
+mojibake
+rootfile
+itemref
